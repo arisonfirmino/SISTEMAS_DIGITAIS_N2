@@ -4,14 +4,14 @@
 
 [![Prévia da demonstração](./thumbnail.png)]()
 
-#### Contador até o RA 2193094
+#### Contador até o meu RA (2193094)
 
-Sete displays de 7 segmentos começam em 0000000 e contam, cada um parando no seu dígito, até formar o RA. Um único Clock e um botão Reset controlam tudo.
+Usei 7 displays de 7 segmentos que começam em 0000000 e vão contando até formar o meu RA. Cada display para no seu dígito. Tudo é controlado por um Clock só e um botão de Reset.
 
 #### Como cada dígito conta
 
-Cada display tem um contador BCD com 4 flip-flops J-K, que conta de 0 a 9. Um decodificador feito só com portas AND, OR e NOT converte esses 4 bits nos segmentos a–g do display.
+Cada display tem um contador BCD que fiz com 4 flip-flops J-K, contando de 0 a 9. Depois, um decodificador feito só com portas AND, OR e NOT pega esses 4 bits e transforma nos segmentos a até g do display.
 
-#### Como o número trava no dígito certo
+#### Como o dígito para no número certo
 
-Um circuito detector com porta NAND (Detecta 2, 1, 9, 3, 0, 9 e 4) percebe quando o contador chegou ao dígito alvo. Uma porta AND então bloqueia o Clock daquele display, que para no valor correto. Para recomeçar, use o Reset.
+Fiz um circuito detector com porta NAND para cada dígito (Detecta 2, 1, 9, 3, 0, 9 e 4). Quando o contador chega no número certo, o detector avisa e uma porta AND trava o Clock daquele display. Assim o número fica parado, e o Reset zera tudo para começar de novo.

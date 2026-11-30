@@ -1,8 +1,8 @@
 ## DEMONSTRAÇÃO
 
-[▶ Assistir à demonstração do projeto]()
+[▶ Assistir à demonstração do projeto](https://youtu.be/X8s5azF0qvM)
 
-[![Prévia da demonstração](./thumbnail.png)]()
+[![Prévia da demonstração](./thumbnail.png)](https://youtu.be/X8s5azF0qvM)
 
 #### Contador até o meu RA (2193094)
 

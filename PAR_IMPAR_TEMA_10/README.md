@@ -1,8 +1,8 @@
 ## DEMONSTRAÇÃO
 
-[▶ Assistir à demonstração do projeto]()
+[▶ Assistir à demonstração do projeto](https://youtu.be/LxGmJSsnnV0)
 
-[![Prévia da demonstração](./thumbnail.png)]()
+[![Prévia da demonstração](./thumbnail.png)](https://youtu.be/LxGmJSsnnV0)
 
 #### Detetor de par e ímpar de 8 bits
 

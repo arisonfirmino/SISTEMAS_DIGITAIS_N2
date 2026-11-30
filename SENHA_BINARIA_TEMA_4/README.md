@@ -1,8 +1,8 @@
 ## DEMONSTRAÇÃO
 
-[▶ Assistir à demonstração do projeto]()
+[▶ Assistir à demonstração do projeto](https://youtu.be/sg1WJ4mRhFo)
 
-[![Prévia da demonstração](./thumbnail.png)]()
+[![Prévia da demonstração](./thumbnail.png)](https://youtu.be/sg1WJ4mRhFo)
 
 #### Sistema de senha binária de 8 bits
 

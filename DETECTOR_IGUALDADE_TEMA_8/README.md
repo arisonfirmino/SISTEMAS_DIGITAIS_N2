@@ -1,8 +1,8 @@
 ## DEMONSTRAÇÃO
 
-[▶ Assistir à demonstração do projeto]()
+[▶ Assistir à demonstração do projeto](https://youtu.be/OpwI-Ol2spo)
 
-[![Prévia da demonstração](./thumbnail.png)]()
+[![Prévia da demonstração](./thumbnail.png)](https://youtu.be/OpwI-Ol2spo)
 
 #### Detector de igualdade de 8 bits
 

@@ -1,8 +1,8 @@
 ## DEMONSTRAÇÃO
 
-[▶ Assistir à demonstração do projeto]()
+[▶ Assistir à demonstração do projeto](https://youtu.be/p95oC_ethuQ)
 
-[![Prévia da demonstração](./thumbnail.png)]()
+[![Prévia da demonstração](./thumbnail.png)](https://youtu.be/p95oC_ethuQ)
 
 #### Gerador de paridade de 4 bits
 
